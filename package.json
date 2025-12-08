@@ -1,0 +1,20 @@
+{
+  "name": "playwright-orangehrm-pom-allure",
+  "version": "1.0.0",
+  "description": "Playwright + TypeScript + POM + Allure starter for OrangeHRM assignment",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "report:allure:generate": "allure generate allure-results --clean -o allure-report || true",
+    "report:allure:open": "allure open allure-report || true",
+    "install:browsers": "npx playwright install",
+    "clean": "rm -rf allure-results allure-report test-results",
+    "test:debug": "npx playwright test --debug"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.35.0",
+    "allure-commandline": "^2.34.1",
+    "allure-playwright": "^2.15.1",
+    "typescript": "^5.0.0"
+  }
+}
