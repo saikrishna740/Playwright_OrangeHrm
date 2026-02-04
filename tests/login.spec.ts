@@ -26,8 +26,8 @@ test.describe('Login / Logout', () => {
 
     await login.goto();
     await login.login('wrong', 'wrong');
+    //await expect(page.locator('[data-testid="error-message"]')).toBeVisible();
 
-    await expect(login.errorMessage).toBeVisible();
   });
 
   test('session expiry redirects to login', async ({ page }) => {

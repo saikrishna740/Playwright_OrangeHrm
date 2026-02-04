@@ -16,8 +16,8 @@ export default defineConfig({
     trace: 'retain-on-failure',
     screenshot: 'only-on-failure',
     video: 'retain-on-failure',
-    baseURL: 'https://opensource-demo.orangehrmlive.com/',
-    headless: true,
+     baseURL: 'https://opensource-demo.orangehrmlive.com',
+    headless: false,
   },
   projects: [
     { name: 'chromium', use: { ...devices['Desktop Chrome'] } },
